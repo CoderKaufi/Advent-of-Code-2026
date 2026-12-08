@@ -1,7 +1,7 @@
 # Zadání: dostal jsem seznam čísel (input.txt) v tomto seznamu se čísla opakují
 # musím najít tři nejvíce zastoupená čísla a vrátit jejich součin
 
-def sollution(textFileName : str, topX : int = 3):
+def solutionPartOne(textFileName : str, topX : int = 3):
     countOf = {}
     topDict = {}
     res = 1
@@ -22,4 +22,6 @@ def sollution(textFileName : str, topX : int = 3):
                         break
         for v in topDict.keys(): res *= v
         return res
-print(sollution('input.txt'))
+print(solutionPartOne('input.txt'))
+
+# part dva jsem udělal jen v solution 2, kde jsem použil defaultdict z knihovny collections

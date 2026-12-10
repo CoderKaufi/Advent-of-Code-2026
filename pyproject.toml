@@ -1,8 +1,9 @@
 [tool.ruff]
-line-length = 88
+line-length = 79
 
 [tool.ruff.format]
+indent-style = "space"
 quote-style = "double"
 
 [tool.ruff.lint]
-select = ["E", "F", "I"]
+select = ["E", "W", "F", "N"]

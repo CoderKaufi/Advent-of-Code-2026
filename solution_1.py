@@ -9,7 +9,7 @@
 pattern = "roygbv"
 
 
-def solutionPartOne(pattern: str, program_file: str) -> int:
+def solution_part_one(pattern: str, program_file: str) -> int:
     res = 0
     cur = pattern[0]
     with open(program_file, "r") as file:
@@ -24,10 +24,10 @@ def solutionPartOne(pattern: str, program_file: str) -> int:
     return res
 
 
-print(solutionPartOne(pattern, "input.txt"))
+print(solution_part_one(pattern, "input.txt"))
 
 
-def solutionPartTwo(pattern: str, program_file: str) -> int:
+def solution_part_two(pattern: str, program_file: str) -> int:
     res = 0
     cur = pattern[0]
     furthest = pattern[0]
@@ -51,4 +51,4 @@ def solutionPartTwo(pattern: str, program_file: str) -> int:
     return res
 
 
-print(solutionPartTwo(pattern, "input.txt"))
+print(solution_part_two(pattern, "input.txt"))
